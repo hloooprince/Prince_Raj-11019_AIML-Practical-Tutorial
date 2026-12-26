@@ -1,4 +1,4 @@
-# AIML Practical & Tutorial (Unit 01 & 05)
+# AIML Practical & Tutorial (Unit 01 to 05)
 
 ## About the Project
 
